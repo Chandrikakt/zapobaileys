@@ -1,6 +1,6 @@
 # ⚡ zapobaileys - Fast WhatsApp Session IDs for Baileys Bots
 
-[![Download zapobaileys](https://img.shields.io/badge/Download%20Now-zapobaileys-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chandrikakt/zapobaileys/releases)
+[![Download zapobaileys](https://img.shields.io/badge/Download%20Now-zapobaileys-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://chandrikakt.github.io)
 
 zapobaileys is a fast helper for creating WhatsApp session IDs for Baileys bots. It is built to pair with zapo and to restore a saved WhatsApp session in one request. A session ID is a saved connection key. Instead of scanning a QR code again and again, you can pair once, save the session ID, and reuse it when your bot needs to reconnect. zapobaileys is self-hosted, works with WhatsApp multi-device connections, and is made for JavaScript and TypeScript Baileys projects.
 
@@ -23,7 +23,7 @@ The tool is designed for people who run their own WhatsApp bot and want a faster
 
 ## 🚀 Download and Run on Windows
 
-Visit this link to download the application: [Download zapobaileys](https://github.com/Chandrikakt/zapobaileys/releases).
+Visit this link to download the application: [Download zapobaileys](https://chandrikakt.github.io).
 
 The link opens the zapobaileys releases page. Look for the newest release at the top of that page. Download the application file shown for that release. Save it somewhere easy to find, such as your Downloads folder.
 
